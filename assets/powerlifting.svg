@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="204" viewBox="0 0 1000 204" role="img" aria-labelledby="title desc">
+  <title id="title">Powerlifting · 2026 Ontario Provincial Championships</title>
+  <desc id="desc">83 kg Junior, 5th place. Squat 235 kg, bench 165 kg, deadlift 250 kg. Total 650 kg.</desc>
+  <rect width="1000" height="204" rx="18" fill="#e8f4ee"/>
+  <g fill="#103937" font-family="Arial,Helvetica,sans-serif">
+    <text x="42" y="48" font-family="Courier New,monospace" font-size="19" letter-spacing="1.5" font-weight="bold" fill="#196456">ONTARIO PROVINCIALS · 2026</text>
+    <text x="39" y="124" font-size="68" letter-spacing="-2.5" font-weight="bold">650<tspan font-size="33" letter-spacing="-.6"> kg total</tspan></text>
+    <text x="42" y="168" font-size="23" fill="#265851">83 kg Junior · 5th place</text>
+    <path d="M406 36v132" stroke="#a7cfc1" stroke-width="1.5"/>
+    <g transform="translate(0 52)">
+      <text x="450" y="8" font-size="23">Squat</text>
+      <path d="M563 0h283" stroke="#bfdcd0" stroke-width="8" stroke-linecap="round"/>
+      <path d="M563 0H829" stroke="#19816c" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="829" r="9" fill="#ffbf55" stroke="#103937" stroke-width="3"/>
+      <text x="958" y="8" font-size="23" font-weight="bold" text-anchor="end">235 kg</text>
+    </g>
+    <g transform="translate(0 102)">
+      <text x="450" y="8" font-size="23">Bench</text>
+      <path d="M563 0h283" stroke="#bfdcd0" stroke-width="8" stroke-linecap="round"/>
+      <path d="M563 0H749.8" stroke="#19816c" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="749.8" r="9" fill="#ffbf55" stroke="#103937" stroke-width="3"/>
+      <text x="958" y="8" font-size="23" font-weight="bold" text-anchor="end">165 kg</text>
+    </g>
+    <g transform="translate(0 152)">
+      <text x="450" y="8" font-size="23">Deadlift</text>
+      <path d="M563 0h283" stroke="#bfdcd0" stroke-width="8" stroke-linecap="round"/>
+      <path d="M563 0H846" stroke="#19816c" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="846" r="9" fill="#ffbf55" stroke="#103937" stroke-width="3"/>
+      <text x="958" y="8" font-size="23" font-weight="bold" text-anchor="end">250 kg</text>
+    </g>
+  </g>
+</svg>

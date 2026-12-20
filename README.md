@@ -1,47 +1,62 @@
-# Hi, I’m Xinyu (Frank) Bo 👋
+<p align="center">
+  <a href="https://babarener.dev/">
+    <picture>
+      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/babarener/babarener/main/assets/intro-mobile.svg">
+      <img src="https://raw.githubusercontent.com/babarener/babarener/main/assets/intro.svg" width="100%" alt="Xinyu (Frank) Bo — Data Analytics and Business Intelligence · Waterloo, Ontario">
+    </picture>
+  </a>
+</p>
 
-**Statistics at the University of Waterloo** · Minor in Combinatorics & Optimization
+<p align="center">
+  <strong>University of Waterloo</strong> · Statistics major · Combinatorics &amp; Optimization minor<br>
+  Graduating <strong>August 2027</strong> · Open to full‑time analytics roles in Canada
+</p>
 
-Graduating August 2027 · Open to full-time analytics roles in Canada
+<p align="center">
+  <a href="https://babarener.dev/">Portfolio</a> &nbsp;
+  <a href="https://www.linkedin.com/in/frank-xinyu-bo/">LinkedIn</a> &nbsp;
+  <a href="mailto:frankxbo@gmail.com">frankxbo@gmail.com</a>
+</p>
 
-I like figuring out why a number changed and what a team can do about it.
+## Behind the averages
 
-- At **Northbridge Financial**, I separated the effects of catastrophes and large claims to find insurance programs with persistently high loss ratios hidden by sector averages.
-- At **Henkel**, I built Power BI dashboards that helped sales teams compare performance across 30+ countries.
-- I co-founded **SwiftWellness** and led marketing and customer outreach.
+> **Was this one bad year, or had we missed a pattern?**
 
-Outside work, I compete in powerlifting.
+At **Northbridge Financial**, I investigated rising property losses across four Ontario sectors. After accounting for catastrophes and large claims, I compared each insurance program’s loss ratio over several years. I flagged programs with **persistently high loss ratios** that sector averages had hidden and recommended them for underwriting review.
 
-[Website](https://babarener.dev/) · [LinkedIn](https://www.linkedin.com/in/frank-xinyu-bo/)
+## Selected work
 
-## Skills & tools
+**Northbridge Financial** · Advanced Analytics Intern<br>
+I rebuilt a legacy SAS report in SQL and Python, cutting the time to rerun it from **over a day to 30 seconds**.
 
-### Analytics & business intelligence
+**Henkel** · Business Intelligence Intern<br>
+I built Power BI sales dashboards covering **30+ countries**. Automated refreshes and data checks saved each region **12+ hours a month**.
 
-![SQL](https://img.shields.io/badge/SQL-003B57?logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?logo=powerbi&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Snowflake](https://img.shields.io/badge/Snowflake-1877A4?logo=snowflake&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoft-excel&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?logo=tableau&logoColor=white)
-![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?logo=google-analytics&logoColor=white)
+**SwiftWellness** · Co-Founder &amp; Head of Marketing<br>
+I used search data, A/B testing and conversion tracking to grow **organic traffic by 35%**.
 
-### Statistics & machine learning
+### Tools I use
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
+`SQL` `Power BI` `Python` `Snowflake` `Excel`
 
-### Development & cloud
+<details>
+  <summary>More tools and methods</summary>
 
-![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonaws&logoColor=white)
+- **Data &amp; reporting** — Data modeling, ETL, data validation, Tableau, Google Analytics
+- **Statistics &amp; machine learning** — R, regression, A/B testing, pandas, NumPy, scikit-learn, PyTorch, TensorFlow
+- **Development &amp; cloud** — C, C++, JavaScript, TypeScript, React, Next.js, HTML, CSS, Git, Azure, AWS
+
+</details>
+
+## On the platform
+
+I compete in powerlifting. After each meet, I review my lifts and decide what to change in training.
+
+<p>
+  <a href="https://babarener.dev/#personal-life">
+    <picture>
+      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/babarener/babarener/main/assets/powerlifting-mobile.svg">
+      <img src="https://raw.githubusercontent.com/babarener/babarener/main/assets/powerlifting.svg" width="100%" alt="2026 Ontario Provincial Powerlifting Championships · 83 kg Junior · 5th place · Squat 235 kg, bench 165 kg, deadlift 250 kg · 650 kg total">
+    </picture>
+  </a>
+</p>
