@@ -10,7 +10,7 @@ I like figuring out why a number changed and what a team can do about it.
 - At **Henkel**, I built Power BI dashboards that helped sales teams compare performance across 30+ countries.
 - I co-founded **SwiftWellness** and led marketing and customer outreach.
 
-Outside work, I compete in powerlifting. I’ve also been a finalist in the BMO and Google GenAI hackathons.
+Outside work, I compete in powerlifting.
 
 [Website](https://babarener.dev/) · [LinkedIn](https://www.linkedin.com/in/frank-xinyu-bo/)
 
